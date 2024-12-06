@@ -6,8 +6,6 @@ import java.beans.PropertyChangeListener;
 import cloneposition.ui_control.BattlePanel;
 
 public class ClonePositionChangeListener implements PropertyChangeListener {
-    private int cloneX = 50; // Default starting position
-    private int cloneY = 50;
     private final BattlePanel battlePanel;
 
     public ClonePositionChangeListener(BattlePanel battlePanel) {
@@ -22,9 +20,9 @@ public class ClonePositionChangeListener implements PropertyChangeListener {
 
         // Update the clone's position
         if ("xCoordinate".equals(propertyName)) {
-            updateClonePosition(newValue, cloneY);
+            updateClonePosition(newValue, battlePanel.getCloneY());
         } else if ("yCoordinate".equals(propertyName)) {
-            updateClonePosition(cloneX, newValue);
+            updateClonePosition(battlePanel.getCloneX(), newValue);
         }
     }
 
@@ -34,11 +32,4 @@ public class ClonePositionChangeListener implements PropertyChangeListener {
         battlePanel.repaint(); // Repaint the panel to update the icon's position
     }
 
-    public int getCloneX() {
-        return cloneX;
-    }
-
-    public int getCloneY() {
-        return cloneY;
-    }
 }

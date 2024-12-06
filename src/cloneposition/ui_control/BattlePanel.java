@@ -10,7 +10,7 @@ import java.util.List;
 
 public class BattlePanel extends JPanel {
     private final List<Projectile> projectiles = new ArrayList<>();
-    private int cloneX, cloneY;
+    private int cloneX = 50, cloneY = 50;
 
     public BattlePanel() {
         // Timer for projectile movement
@@ -23,6 +23,14 @@ public class BattlePanel extends JPanel {
 
     public void setCloneY(int y) {
         cloneY = y;
+    }
+
+    public int getCloneX() {
+        return cloneX;
+    }
+
+    public int getCloneY() {
+        return cloneY;
     }
 
     @Override
