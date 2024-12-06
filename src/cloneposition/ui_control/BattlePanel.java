@@ -41,7 +41,7 @@ public class BattlePanel extends JPanel {
         g.setColor(Color.WHITE);
         g.fillRect(0, 0, getWidth(), getHeight());
 
-        // Draw the warrior icon (red circle)
+        // Draw the clone icon (red circle)
         g.setColor(Color.RED);
         g.fillOval(cloneX - 10, cloneY - 10, 20, 20);
 
