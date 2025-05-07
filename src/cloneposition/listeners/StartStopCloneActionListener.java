@@ -1,14 +1,12 @@
 package cloneposition.listeners;
 
-import javax.swing.*;
-
 import cloneposition.ui_objects.Clone;
-
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.util.Random;
 import java.util.Timer;
 import java.util.TimerTask;
+import javax.swing.*;
 
 public class StartStopCloneActionListener implements ActionListener {
     private Timer timer;
@@ -49,7 +47,8 @@ public class StartStopCloneActionListener implements ActionListener {
 
                     // Update Y coordinate
                     int deltaY = random.nextInt(10) + 1; // Random step between 1 and 10
-                    if (currentY + deltaY * direction[1] > 400 || currentY + deltaY * direction[1] < 0) {
+                    if (currentY + deltaY * direction[1] > 390 || currentY + deltaY * direction[1] < 10) {
+
                         direction[1] *= -1; // Reverse direction
                     }
                     clone.setYCoordinate(currentY + deltaY * direction[1]);
