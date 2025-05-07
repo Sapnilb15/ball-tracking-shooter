@@ -15,6 +15,6 @@ public class CloneObserverMain {
             // Make you the observer of the clone's position
             ClonePositionChangeListener you = new ClonePositionChangeListener(ui.getBattlePanel());
             clone.addPropertyChangeListener(you);
-        });//.
+        });//
     }
 }
