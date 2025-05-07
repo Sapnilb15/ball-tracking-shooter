@@ -43,7 +43,7 @@ public class BattlePanel extends JPanel {
         g.setColor(Color.RED);
         g.fillOval(cloneX - 10, cloneY - 10, 20, 20);
 
-        // Draw the blue icon (center)
+        // Draw the blue icon (center).
         int centerX = getWidth() / 2;
         int centerY = getHeight() / 2;
         g.setColor(Color.BLUE);
