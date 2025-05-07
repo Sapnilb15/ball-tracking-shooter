@@ -1,9 +1,9 @@
 package cloneposition;
 
-import javax.swing.*;
 import cloneposition.listeners.*;
 import cloneposition.ui_control.CloneObserverUI;
 import cloneposition.ui_objects.Clone;
+import javax.swing.*;
 
 public class CloneObserverMain {
     public static void main(String[] args) {
@@ -15,6 +15,6 @@ public class CloneObserverMain {
             // Make you the observer of the clone's position
             ClonePositionChangeListener you = new ClonePositionChangeListener(ui.getBattlePanel());
             clone.addPropertyChangeListener(you);
-        });
+        });//.
     }
 }
