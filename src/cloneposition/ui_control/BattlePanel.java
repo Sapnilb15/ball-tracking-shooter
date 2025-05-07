@@ -1,12 +1,10 @@
 package cloneposition.ui_control;
 
-import javax.swing.*;
-
 import cloneposition.ui_objects.Projectile;
-
 import java.awt.*;
 import java.util.ArrayList;
 import java.util.List;
+import javax.swing.*;
 
 public class BattlePanel extends JPanel {
     private final List<Projectile> projectiles = new ArrayList<>();
@@ -64,6 +62,7 @@ public class BattlePanel extends JPanel {
         int dx = cloneX - centerX;
         int dy = cloneY - centerY;
         double distance = Math.sqrt(dx * dx + dy * dy);
+        if (distance == 0) distance = 0.001;  
         double speed = 5; // Projectile speed
         double vx = (dx / distance) * speed;
         double vy = (dy / distance) * speed;
