@@ -1,9 +1,8 @@
 package cloneposition.ui_control;
 
-import javax.swing.*;
-
 import cloneposition.listeners.StartStopCloneActionListener;
 import cloneposition.ui_objects.Clone;
+import javax.swing.*;
 
 public class StartStopCloneButton {
     private final JToggleButton button;
